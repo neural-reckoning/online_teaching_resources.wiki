@@ -9,3 +9,5 @@ I experimented with a bunch of options (I'll mention some issues at the end), bu
 * Hardware: generic HD webcam, Blue Yeti microphone, Microsoft Surface tablet and pen.
 * Software: PowerPoint, OneNote, TeamViewer, OBS, DaVinci Resolve
 * Output is a single combined view (see below).
+
+![Dan Goodman online teaching output](https://raw.githubusercontent.com/neural-reckoning/online_teaching_resources/main/dan_goodman_output.png)
