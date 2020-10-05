@@ -10,4 +10,6 @@ I experimented with a bunch of options (I'll mention some issues at the end), bu
 * Software: PowerPoint, OneNote, TeamViewer, OBS, DaVinci Resolve
 * Output is a single combined view (see below).
 
-<img src="https://raw.githubusercontent.com/neural-reckoning/online_teaching_resources/main/dan_goodman_output.png" style="border: 1px solid black">
+<kbd>
+<img src="https://raw.githubusercontent.com/neural-reckoning/online_teaching_resources/main/dan_goodman_output.png">
+</kbd>
