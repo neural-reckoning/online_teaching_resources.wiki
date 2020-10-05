@@ -1,6 +1,6 @@
 # Online teaching resources
 
-This wiki is a collection of tips and resources for preparing online teaching.
+This wiki is a collection of tips and resources for preparing online teaching. It is supposed to be a collaboratively produced resource, so please go ahead and add whatever you have found useful.
 
 ## Hardware
 
