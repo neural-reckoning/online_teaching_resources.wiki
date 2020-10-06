@@ -13,7 +13,7 @@ Example video: [Cognitive Maps in rats](https://www.youtube.com/watch?v=2VDa48Ql
 I soon realised that online teaching breaks down into two categories: a) offline recording for course material, b) realtime interaction via Teams, Blackboard Collaborate, etc. Here, I’ll focus on the former.
 
 I’m taking the opportunity of the pandemic to ‘flip the classroom’ for my undergraduate Cognition course. So students will progress through online materials (I provide written notes, readings, and my own videos) before the scheduled class. So students get something that looks like this on Blackboard:
-![](bv_online_view.png)
+![](https://github.com/neural-reckoning/online_teaching_resources/blob/main/bv_online_view.png)
 
 During the synchronous class time (we use Blackboard Collaborate) I go over course housekeeping, use [spaced practice questions](https://www.learningscientists.org/blog/2016/7/21-1), and answer questions from the students. I aim to keep doing this after the pandemic is over, so this time and effort will not be a one time deal.
 
@@ -21,16 +21,16 @@ During the synchronous class time (we use Blackboard Collaborate) I go over cour
 I quickly found that [OBS](https://obsproject.com) is the go to software to use here. It's free and basically allows you to bring together various audio and video sources and combine them together into _scenes_. This is a pretty cool feature, espectially as you can quickly switch between scenes live while you are recording. This means I can show just the camera view to focus on what I'm saying, or I can show slides + camera view, or I can also add input from my iPad if I want to do some live sketching. Here are some screenshots that show the various scenes, taken from my [video on cognitive maps in rats](https://www.youtube.com/watch?v=2VDa48QlGjE)
 
 A scene to focus on addressing the audience:
-![](bv_obs_face.png)
+![](https://github.com/neural-reckoning/online_teaching_resources/blob/main/bv_obs_face.png)
 
 A scene to explain concepts by drawing on the iPad.
-![](bv_obs_ipad.png)
+![](https://github.com/neural-reckoning/online_teaching_resources/blob/main/bv_obs_ipad.png)
 
 A scene to focus on slides:
-![](bv_obs_keynote.png)
+![](https://github.com/neural-reckoning/online_teaching_resources/blob/main/bv_obs_keynote.png)
 
 And a varient with smaller slides from one of my [Is the brain a computer](https://www.youtube.com/watch?v=m3-mGbXOhVY) videos
-![](bv_obs_keynote2.png)
+![](https://github.com/neural-reckoning/online_teaching_resources/blob/main/bv_obs_keynote2.png)
 
 ## Audio
 I figured that getting good audio was really key. I was initially going to get a Blue Yeti because it seemed to be the go-to mic. But there are a [ton of reasons](https://www.echorivera.com/blog/dont-buy-a-yeti) why this might not work for you. Basically, this is an example of a condensing microphone, and these are typically very sensitive. This means that unless you have a sound-treated room, they will pick up echo bouncing off the walls and extraneous sound from outside.
@@ -63,8 +63,8 @@ I perhaps went a bit over the top here, but for lighting gear, the [Andoer Travo
 If I knew about it at the time, I may have tried the cheaper (but excellent) [RALENO LED Video Light](https://www.amazon.co.uk/dp/B07TYLGFD5). It is a bit smaller, but I think it would be very effective lower budget option. I am seriously impressed with this product!
 
 ## Physical setup
-The overall setup looks a bit like this. It's all mounted on a VESA system which I basically copied from [this video](https://www.youtube.com/watch?v=WedG8LKO6ks) by [DSLR Video Shooter](https://www.youtube.com/channel/UCMmA0XxraDP7ZVbv4eY3Omg)
-![](bv_setup.png)
+The overall setup looks a bit like this. It's all mounted on a VESA system which I basically copied from [this video](https://www.youtube.com/watch?v=WedG8LKO6ks) by [DSLR Video Shooter](https://www.youtube.com/channel/UCMmA0XxraDP7ZVbv4eY3Omg). Excuse the messy desk.
+![](https://github.com/neural-reckoning/online_teaching_resources/blob/main/bv_setup.png)
 
 The speakers here can be ignored - they are just for audio listening pleasure when I work from home and are not part of the online teaching setup.
 
