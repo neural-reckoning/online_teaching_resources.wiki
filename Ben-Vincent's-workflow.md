@@ -43,7 +43,7 @@ This makes a massive difference compared to my inbuilt iMac microphone. It’s n
 
 ## Video
 You could easily get away with using your inbuild webcam for a no cost solution here. I had a DSLR anyway, so I wanted to use that to improve the quality. I had a Nikon D7500, but I had to buy a few bits to get it working:
-- external 'fake' battery to avoid having to keep recharing the battery, and avoid it running out during recording.
+- external 'fake' battery to avoid having to keep recharging the battery, and avoid it running out during recording.
 - micro HDMI to HDMI cable
 - HDMI capture card.
 
@@ -53,14 +53,14 @@ I started off buying a cheap HDMI capture card (£25) which was allegedly 1080p.
 ### DSLR
 If you use a DSLR, you will have to look into using the appropriate settings - you want it on full manual mode so you'll have to think about a bunch of stuff there. It's not hard, but it's camera dependent.
 
-I don't recommend the Nikon D7500 as a video camera. Nikon's basically have non-existent auto-focus (mine literally doesn't work) so you have to use manual focus on your lens. It is also not great as a 'webcam' because there's a rediculously massive lag for video processing time. I don't have another camera to compare to, but I have figured out that there's a ~375ms video processing lag. In terms of recording, you have to set up an appropriate AV sync lag so that your audio and video inputs are synchronised. This took some experimentation (I basically ran a psychophysical staircase procedure on myself and ended up with a best guess of a 375ms video proessing lag).
+I don't recommend the Nikon D7500 as a video camera. Nikon's basically have non-existent auto-focus (mine literally doesn't work) so you have to use manual focus on your lens. It is also not great as a 'webcam' because there's a rediculously massive lag for video processing time. I don't have another camera to compare to, but I have figured out that there's a ~375ms video processing lag. In terms of recording, you have to set up an appropriate AV sync lag so that your audio and video inputs are synchronised. This took some experimentation - I basically ran a psychophysical staircase procedure on myself and ended up with a best guess of a 375ms video processing lag.
 
 ### Lighting
 If you have good (and reliable) natural lighting then I'd just go with that. But I live in Scotland so...
 
-I perhaps went a bit over the top here, but for lighting gear, the [Andoer Travor FL-3060A](https://www.amazon.co.uk/gp/product/B01MT4JEFI) is pretty optimal. It's a compact LED panel that you can roll up for transport. You get a remote with it that lets you change not only the brightness, but also the colour temperature.
+I perhaps went a bit over the top here, but for lighting gear, the [Andoer Travor FL-3060A](https://www.amazon.co.uk/gp/product/B01MT4JEFI) is pretty optimal. It's a compact LED panel that you can roll up for transport or storage. You get a remote with it that lets you change not only the brightness, but also the colour temperature.
 
-If I knew about it at the time, I may have tried the cheaper (but excellent) [RALENO LED Video Light](https://www.amazon.co.uk/dp/B07TYLGFD5). It is a bit smaller, but I think it would be very effective lower budget option. I am seriously impressed with this product!
+If I knew about it at the time, I may have tried the cheaper (but excellent) [RALENO LED Video Light](https://www.amazon.co.uk/dp/B07TYLGFD5). It is a bit smaller, but I think it would be very effective lower budget option. I am seriously impressed with this product.
 
 ## Physical setup
 The overall setup looks a bit like this. It's all mounted on a VESA system which I basically copied from [this video](https://www.youtube.com/watch?v=WedG8LKO6ks) by [DSLR Video Shooter](https://www.youtube.com/channel/UCMmA0XxraDP7ZVbv4eY3Omg). Excuse the messy desk.
