@@ -7,6 +7,8 @@
 - Software: OBS, Keynote, Chrome
 - Hardware: Nikon D7500 SLR, Elgato 4k capture card, Samson Q2U microphone + boom arm, iPad.
 
+Example video: [Cognitive Maps in rats](https://www.youtube.com/watch?v=2VDa48QlGjE)
+
 ## General approach
 I soon realised that online teaching breaks down into two categories: a) offline recording for course material, b) realtime interaction via Teams, Blackboard Collaborate, etc. Here, I’ll focus on the former.
 
