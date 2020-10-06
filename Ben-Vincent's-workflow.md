@@ -1,5 +1,7 @@
 # Ben Vincent’s workflow
 
+Ben can be found on Twitter [@inferencelab](https://twitter.com/inferencelab). Feel free to ask questions at [this tweet here](https://twitter.com/inferencelab/status/1313411253998682112?s=20).
+
 ## Quick summary
 - Convert existing lectures into online written materials, interspersed with short videos (5-15 mins).
 - Flip the classroom: students go through online materials before the class which focusses on questions and spaced practice.
