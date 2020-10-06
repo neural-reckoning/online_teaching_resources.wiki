@@ -15,3 +15,4 @@ Put list of relevant software that can be used here.
 Below are some pages with sample workflows from some contributors.
 
 * [Dan Goodman](https://github.com/neural-reckoning/online_teaching_resources/wiki/Dan-Goodman-workflow)
+* [Ben Vincent](https://github.com/neural-reckoning/online_teaching_resources/wiki/Ben-Vincent's-workflow)
