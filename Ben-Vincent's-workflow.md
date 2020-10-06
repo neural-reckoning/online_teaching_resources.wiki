@@ -67,3 +67,14 @@ The overall setup looks a bit like this. It's all mounted on a VESA system which
 ![](bv_setup.png)
 
 The speakers here can be ignored - they are just for audio listening pleasure when I work from home and are not part of the online teaching setup.
+
+Full parts list:
+- DSLR (Nikon D7500, already owned).
+- External power supply for DSLR (~£30).
+- HDMI cable (~£5).
+- Elgato CamLink 4k capture card (~£100).
+- VESA mounting system (£110 all in). See [this video](https://www.youtube.com/watch?v=WedG8LKO6ks) for details.
+- LED light panel (£150).
+- Samson Q2U (£60).
+- Microphone boom arm (£30).
+- iPad Pro + pencil (already owned).
