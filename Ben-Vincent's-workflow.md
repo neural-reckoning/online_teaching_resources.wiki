@@ -31,7 +31,7 @@ A scene to explain concepts by drawing on the iPad.
 A scene to focus on slides:
 ![](https://github.com/neural-reckoning/online_teaching_resources/blob/main/bv_obs_keynote.png)
 
-And a varient with smaller slides from one of my [Is the brain a computer](https://www.youtube.com/watch?v=m3-mGbXOhVY) videos
+And a variant with smaller slides from one of my [Is the brain a computer](https://www.youtube.com/watch?v=m3-mGbXOhVY) videos
 ![](https://github.com/neural-reckoning/online_teaching_resources/blob/main/bv_obs_keynote2.png)
 
 ## Audio
