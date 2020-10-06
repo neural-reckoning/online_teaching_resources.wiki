@@ -1,6 +1,6 @@
 # Online teaching resources
 
-This wiki is a collection of tips and resources for preparing online teaching. It is supposed to be a collaboratively produced resource, so please go ahead and add whatever you have found useful.
+This wiki is a collection of tips and resources for preparing online teaching. It is supposed to be a collaboratively produced resource, so please go ahead and add whatever you have found useful. Please contact [Dan Goodman](http://neural-reckoning.org/dan_goodman.html) to be added to the GitHub repo if you want to upload images.
 
 ## Hardware
 
